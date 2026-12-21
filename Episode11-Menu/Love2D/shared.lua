@@ -17,7 +17,7 @@ S.debug			= false
 S.gamestates	= {menu = 1, play = 2, leaderboard = 3, quit = 4}
 S.gamestate		= 1
 S.score 		= 0
-S.fontName 		= "font/ARIALN.ttf"
+S.fontName 		= "font/ARIALN.TTF"
 S.fonts = 
 {
 	size14 = love.graphics.newFont(S.fontName, 14),
