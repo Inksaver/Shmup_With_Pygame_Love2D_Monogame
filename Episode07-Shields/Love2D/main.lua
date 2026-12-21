@@ -99,8 +99,9 @@ local function shoot()
 end
 
 local function loadImages()
+	-- filenames corrected for Linux
 	sprites.background = love.graphics.newImage("img/starfield.png")
-	sprites.player = love.graphics.newImage("img/PlayerShip1_orange.png")
+	sprites.player = love.graphics.newImage("img/playerShip1_orange.png")
 	sprites.bullet = love.graphics.newImage("img/laserRed16.png")
 	sprites.meteors = {}
 	
